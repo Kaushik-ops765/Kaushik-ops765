@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Kaushik Shankar Hansdah 👋
 
-<!--
-**Kaushik-ops765/Kaushik-ops765** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech student at K.R. Mangalam University, aspiring Data Scientist.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Skill | Level |
+|---|---|
+| Linux (Ubuntu) | Beginner |
+| Bash scripting | Beginner |
+| Git and GitHub | Beginner |
+| REST APIs (curl, jq) | Beginner |
+| Markdown | Beginner |
+
+## Projects
+
+- [DeveloperPortfolio]: Linux docs, shell scripts, API work and career roadmap
+- [Portfolio website]
+
+## Connect
+
+- [GitHub](https://github.com/Kaushik-ops765)
+- [LinkedIn](https://www.linkedin.com/in/kaushik-shankar-hansdah-18b211424/)
