@@ -14,8 +14,8 @@ B.Tech student at K.R. Mangalam University, aspiring Data Scientist.
 
 ## Projects
 
-- [DeveloperPortfolio]: Linux docs, shell scripts, API work and career roadmap
-- [Portfolio website]
+- [DeveloperPortfolio]:(https://github.com/Kaushik-ops765/Developer_eco_portfolio) Linux docs, shell scripts, API work and career roadmap
+- [Portfolio website] (https://kaushik-ops765.github.io/DeveloperPortfolio)
 
 ## Connect
 
